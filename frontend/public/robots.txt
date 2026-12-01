@@ -1,0 +1,7 @@
+// this folder is for chroling our website on  google 
+// and Manifest.json folder is take care about , when you load your website for first time than it will take some time this foler to load 2nd time very fast by storing the session on client side 
+
+
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
